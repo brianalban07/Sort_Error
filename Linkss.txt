@@ -1,0 +1,74 @@
+All MIC N2
+C4lapan456789
+https://f608.cim.wistron.com/Portal/Login.aspx
+http://f60h.cim.wistron.com/Portal/Portal.aspx
+https://f606.cim.wistron.com/Portal/Login.aspx
+
+MIC F60K
+https://f60k.cim.wistron.com/Portal/Portal.aspx
+Aa1110206P
+
+N2 Server 10.38.248.149/145
+C4lapan123456789
+
+Fusioneye
+A3 http://10.28.156.180/member/login/
+114B453P
+Aa114B453P
+
+https://naomi-n1-fusioneye-prd.wistron.com/member/login/?next=%2F
+1110883P
+Derick123
+
+http://10.38.248.180/
+1110206P-BRIAN
+Mindoro5678
+
+https://naomi-n1-fusioneye-prd.wistron.com/
+Mindoro5678
+
+1131158P
+Aa1131158P
+
+FAE
+Aa12345678
+
+101
+Mh5700!!
+
+https://hqmyfa.wistron.com/Logon/Login.aspx
+my laptop password
+C4lapan987654321
+ 
+logsearch
+http://10.38.248.146:8000/login
+http://10.38.248.145:8000/login
+
+
+Wistron app
+https://hr.wistron.com/psc/PRD/?cmd=login&languageCd=ENG&
+
+Columbus
+https://columbus.wistron.com/app/chatRoom
+
+Payslip
+https://hrapp.wistron.com/PaySlipLogin.aspx
+
+Remote
+https://localhost:60001/#login
+https://localhost:8125/
+
+Dining
+https://adm-diningui.wistron.com/main/report/repeat-meal-correction
+
+
+my github
+https://brianalban07.github.io/cycle_time.github.io/
+https://brianalban07.github.io/new_cycle/
+https://brianalban07.github.io/Sort_Error/
+
+Webservice N2
+http://f60h.cim.wistron.com/TEster.Webservice/WebService.asmx
+
+DLT
+https://authwt.wistron.com/auth/Account/Login?ReturnUrl=%2Fauth%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dww-portal%26redirect_uri%3Dhttps%253A%252F%252Fdlt.wistron.com%252Fauth%252Fcallback%26response_type%3Did_token%2520token%26scope%3Dopenid%2520profile%2520api1%26state%3Da03bb9d0766b411aaec5091436d967cc%26nonce%3Ddc74fdac6faf43d7bdc00205e84fb1fd
